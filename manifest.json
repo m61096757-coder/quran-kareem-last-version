@@ -12,14 +12,14 @@
   "icons": [
     {
       "src": "./icon-192.jpg",
-      "sizes": "any",
-      "type": "image/jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
       "purpose": "any"
     },
     {
       "src": "./icon-512.jpg",
-      "sizes": "any",
-      "type": "image/jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
       "purpose": "any maskable"
     }
   ]
