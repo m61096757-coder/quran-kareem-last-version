@@ -1,4 +1,4 @@
-const CACHE_NAME = "mushaf-final-v16";
+const CACHE_NAME = "mushaf-final-v17";
 const AUDIO_CACHE = "mushaf-audio-v1";
 
 const CORE_ASSETS = [
@@ -6,7 +6,7 @@ const CORE_ASSETS = [
   "./index.html",
   "./style.css",
   "./app.js",
-  "./manifest.webmanifest",
+  "./manifest.json",
   encodeURI("./data/100-dua.json"),
   "./data/database.json",
   encodeURI("./data/dua.json"),
