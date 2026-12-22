@@ -1,5 +1,5 @@
-const CACHE_NAME = "mushaf-final-v8";
-const AUDIO_CACHE = "mushaf-audio-v7";
+const CACHE_NAME = "mushaf-final-v10";
+const AUDIO_CACHE = "mushaf-audio-v1";
 
 const CORE_ASSETS = [
   "./",
