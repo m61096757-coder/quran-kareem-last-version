@@ -1,0 +1,26 @@
+{
+  "name": "القرآن الكريم - مصحف بدون نت",
+  "short_name": "القرآن الكريم",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbf7ee",
+  "theme_color": "#1c1915",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "./icon-192.jpg",
+      "sizes": "any",
+      "type": "image/jpg",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.jpg",
+      "sizes": "any",
+      "type": "image/jpg",
+      "purpose": "any maskable"
+    }
+  ]
+}
