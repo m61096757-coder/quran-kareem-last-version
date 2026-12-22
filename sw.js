@@ -7,12 +7,12 @@ const CORE_ASSETS = [
   "./style.css",
   "./app.js",
   "./mainfest.json",
-  encodeURI("./data/100-dua.json"),
-  "./data/database.json",
-  encodeURI("./data/dua.json"),
-  "./fonts/kfgqpc-hafs-uthmanic-script.ttf",
-  "./icons/icon-192.png",
-  "./icons/icon-512.png"
+  encodeURI("./100-dua.json"),
+  "./database.json",
+  encodeURI("./dua.json"),
+  "./kfgqpc-hafs-uthmanic-script.ttf",
+  "./icon-192.png",
+  "./icon-512.png"
 ];
 
 self.addEventListener("install", event => {
