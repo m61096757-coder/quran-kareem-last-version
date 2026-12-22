@@ -1,7 +1,7 @@
 const TOTAL_PAGES = 604;
-const DUA_100_PATH = encodeURI("./data/100-dua.json");
-const JSON_PATH = "./data/database.json";
-const DUA_KHATMA_PATH = encodeURI("./data/dua.json");
+const DUA_100_PATH = encodeURI("./100-dua.json");
+const JSON_PATH = "./database.json";
+const DUA_KHATMA_PATH = encodeURI("./dua.json");
 const SURAH_PER_PAGE = true;
 
 const KEYS = {
