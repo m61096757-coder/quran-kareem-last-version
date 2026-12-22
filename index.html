@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>القرآن الكريم</title>
+  <link rel="manifest" href="./mainfest.json">
+  <meta name="theme-color" content="#1c1915">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" sizes="192x192" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- الشريط العلوي الشفاف -->
+  <header id="topBar" class="top-bar">
+    <span class="juz-name">الجزء الأول</span>
+    <span class="page-number">1</span>
+    <span class="surah-name">سورة الفاتحة</span>
+  </header>
+
+  <!-- أيقونة المصحف العائمة في المنتصف -->
+  <div id="floatingBook" class="floating-book" title="إخفاء/إظهار القوائم">📖</div>
+
+  <!-- صفحة المصحف -->
+  <main id="mushafPage" class="mushaf-page">
+    <div class="page-content">
+      <p class="quran-text">جاري تحميل المصحف...</p>
+    </div>
+  </main>
+
+  <!-- الشريط السفلي الداكن (3 صفوف زي الصورة) -->
+  <nav id="bottomBar" class="bottom-bar">
+    <div class="bar-row row-actions">
+      <button type="button" id="searchBtn">🔍</button>
+      <button type="button" id="saveBookmarkBtn">📑 حفظ علامة</button>
+      <button type="button" id="goBookmarkBtn">🔖 انتقال إلى العلامة</button>
+      <button type="button" id="themeToggle">☀️</button>
+    </div>
+    <div class="bar-row row-grid">
+      <button type="button" id="indexBtn">☰ الفهرس</button>
+      <button type="button" id="hizbBtn">◷ الأجزاء</button>
+      <button type="button" id="pagesBtn">▤ الصفحات</button>
+    </div>
+    <div class="bar-row row-grid">
+      <!-- <button type="button" id="shareBtn">🔗 مشاركة</button>
+      <button type="button" id="aboutBtn">👥 أعمالنا</button> -->
+      <button type="button" id="moreBtn">••• المزيد</button>
+    </div>
+  </nav>
+
+  <!-- نافذة الفهرس والأجزاء والمزيد -->
+  <div id="modalBackdrop" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="modalTitle"></h2>
+        <button type="button" id="modalClose">✕</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
