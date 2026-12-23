@@ -1,4 +1,4 @@
-const CACHE_NAME = "mushaf-final-v26";
+const CACHE_NAME = "mushaf-final-v28";
 const AUDIO_CACHE = "mushaf-audio-v1";
 
 const CORE_ASSETS = [
@@ -11,8 +11,8 @@ const CORE_ASSETS = [
   "./data/database.json",
   encodeURI("./data/dua.json"),
   "./fonts/kfgqpc-hafs-uthmanic-script.ttf",
-  "./icons/icon-192.jpg",
-  "./icons/icon-512.jpg"
+  "./icons/icon-192.png",
+  "./icons/icon-512.png"
 ];
 
 self.addEventListener("install", event => {
